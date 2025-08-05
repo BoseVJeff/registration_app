@@ -27,4 +27,6 @@
     <string name="promo_switch_label">मैं प्रचार संबंधी संदेश प्राप्त करना चाहता हूँ</string>
     <string name="tnc_checkbox_label">मैं नियम और शर्तों से सहमत हूं</string>
     <string name="create_account_signup_button_label">खाता बनाएँ</string>
+    <string name="menu_item_settings">सेटिंग्स</string>
+    <string name="menu_item_contact_us">संपर्क करें</string>
 </resources>
