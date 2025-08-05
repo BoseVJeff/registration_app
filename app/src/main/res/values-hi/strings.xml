@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Registration App</string>
+    <string name="log_in">लॉग इन करो</string>
+    <string name="username_login_hint">उपयोगकर्ता नाम</string>
+    <string name="password_login_hint">पासवर्ड</string>
+    <string name="log_in_button_text">लॉग इन करो</string>
+    <string name="new_user_question_login">नए उपयोगकर्ता?</string>
+    <string name="sign_up_prompt_login">पंजीकृत करें</string>
+    <string name="welcome_profile_page">स्वागत है</string>
+    <string name="sign_up_page_title">पंजीकृत करें</string>
+    <string name="username_signup_prompt">उपयोगकर्ता नाम</string>
+    <string name="username_signup_hint">उपयोगकर्ता नाम</string>
+    <string name="password_signup_prompt">पासवर्ड</string>
+    <string name="password_signup_hint">पासवर्ड</string>
+    <string name="email_signup_prompt">ईमेल</string>
+    <string name="email_signup_hint">ईमेल पता</string>
+    <string name="address_signup_prompt">पता</string>
+    <string name="address_signup_text">डाक का पता</string>
+    <string name="phone_signup_prompt">फ़ोन</string>
+    <string name="phone_signup_text">फोन संख्या</string>
+    <string name="age_signup_prompt">उम्र</string>
+    <string name="age_signup_hint">उम्र</string>
+    <string name="gender_signup_prompt">लिंग</string>
+    <string name="gender_male_signup_label">आदमी</string>
+    <string name="gender_female_signup_label">औरत</string>
+    <string name="gender_unknown_signup_label">बताना नहीं चाहते</string>
+    <string name="promo_switch_label">मैं प्रचार संबंधी संदेश प्राप्त करना चाहता हूँ</string>
+    <string name="tnc_checkbox_label">मैं नियम और शर्तों से सहमत हूं</string>
+    <string name="create_account_signup_button_label">खाता बनाएँ</string>
+</resources>

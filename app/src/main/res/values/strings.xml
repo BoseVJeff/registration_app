@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Registration App</string>
+    <string name="log_in">Log In</string>
+    <string name="username_login_hint">Username</string>
+    <string name="password_login_hint">Password</string>
+    <string name="log_in_button_text">Log In</string>
+    <string name="new_user_question_login">New User?</string>
+    <string name="sign_up_prompt_login">Sign Up</string>
+    <string name="welcome_profile_page">Welcome</string>
+    <string name="sign_up_page_title">Sign Up</string>
+    <string name="username_signup_prompt">Username</string>
+    <string name="username_signup_hint">Username</string>
+    <string name="password_signup_prompt">Password</string>
+    <string name="password_signup_hint">Password</string>
+    <string name="email_signup_prompt">Email</string>
+    <string name="email_signup_hint">Email Address</string>
+    <string name="address_signup_prompt">Address</string>
+    <string name="address_signup_text">Postal Address</string>
+    <string name="phone_signup_prompt">Phone</string>
+    <string name="phone_signup_text">Contact Phone</string>
+    <string name="age_signup_prompt">Age</string>
+    <string name="age_signup_hint">Age</string>
+    <string name="gender_signup_prompt">Gender</string>
+    <string name="gender_male_signup_label">Male</string>
+    <string name="gender_female_signup_label">Female</string>
+    <string name="gender_unknown_signup_label">Prefer not to say</string>
+    <string name="promo_switch_label">I want to receive promotional messages</string>
+    <string name="tnc_checkbox_label">I agree to the Terms and Conditions</string>
+    <string name="create_account_signup_button_label">Create Account</string>
+</resources>
